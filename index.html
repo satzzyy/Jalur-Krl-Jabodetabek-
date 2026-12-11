@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JALUR — Panduan lintas Commuter Line Jabodetabek</title>
+<meta name="description" content="Panduan langkah demi langkah lintas Commuter Line Jabodetabek: pilih stasiun, lihat tempat pindah, baca tarif perkiraan.">
+<link rel="icon" href="img/mark-v3.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=41">
+</head>
+<body>
+<a class="skip" href="#isi">Langsung ke isi</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="JALUR, beranda">
+    <img src="img/mark-v3.svg" alt="" width="36" height="36">
+    <span class="brand-text"><span class="word-wrap"><span class="word">Jalur</span><i class="streak" aria-hidden="true"></i></span><small>Commuter Jabodetabek</small></span>
+  </a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="menu-list">
+    <span class="sr">Menu</span><i></i><i></i>
+  </button>
+  <nav id="menu-list">
+    <a href="index.html" aria-current="page">Beranda</a>
+    <a href="peta.html">Peta lintas</a>
+    <a href="rute.html">Cari rute</a>
+    <a href="cara.html">Cara naik</a>
+    <a href="#tarif">Tarif</a>
+  </nav>
+</header>
+
+<main id="isi">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Mulai dari sini</p>
+      <h1>Tiga langkah sampai tahu kereta mana.</h1>
+      <ol class="steps">
+        <li><b>Pilih stasiun</b><span>Asal dan tujuan.</span></li>
+        <li><b>Lihat lintas</b><span>Warna dan titik pindah.</span></li>
+        <li><b>Berangkat</b><span>Cek jam, lalu tap kartu.</span></li>
+      </ol>
+      <form class="finder" id="finder" action="rute.html" autocomplete="off">
+        <p class="finder-kicker">Langkah 1 dari 3 · isi dua stasiun</p>
+        <div class="field">
+          <label for="asal">Naik dari</label>
+          <input id="asal" name="dari" list="stasiun" placeholder="Ketik, misalnya Depok" required>
+        </div>
+        <button class="swap" type="button" id="swap" aria-label="Tukar asal dan tujuan">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 7h11M14 4l4 3-4 3M17 17H6M10 14l-4 3 4 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="field">
+          <label for="tujuan">Turun di</label>
+          <input id="tujuan" name="ke" list="stasiun" placeholder="Ketik, misalnya Bekasi" required>
+        </div>
+        <button class="go" type="submit">Lihat rute</button>
+        <datalist id="stasiun"></datalist>
+      </form>
+      <p class="fine">Belum tahu nama stasiunnya? <a href="peta.html">Buka peta lintas</a>, atau baca <a href="cara.html">cara naik dari awal</a>.</p>
+    </div>
+    <figure class="hero-photo">
+      <img src="img/hero-sm.jpg" alt="Rangkaian Commuter Line JR 205 berangkat dari Stasiun Manggarai, tampak depan merah dan bodi perak." width="1494" height="1000">
+      <figcaption>
+        <b>Manggarai</b>
+        <span>Rangkaian JR 205, Commuter Line. Foto: Andra Radithya, CC BY-SA 4.0.</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="guide" id="panduan">
+    <header class="sec">
+      <p class="eyebrow">Supaya tidak tersesat</p>
+      <h2>Ikuti urutannya. Jangan loncat.</h2>
+    </header>
+    <div class="guide-grid">
+      <a class="guide-card" href="rute.html">
+        <span class="n">01</span>
+        <h3>Cari rute</h3>
+        <p>Isi stasiun naik dan stasiun turun. Situs ini yang menghitung lintas dan tempat pindahnya.</p>
+      </a>
+      <a class="guide-card" href="peta.html">
+        <span class="n">02</span>
+        <h3>Cocokkan warnanya</h3>
+        <p>Lima lintas punya lima warna. Di peron, naik kereta yang warnanya sama dengan hasil pencarian.</p>
+      </a>
+      <a class="guide-card" href="cara.html">
+        <span class="n">03</span>
+        <h3>Naik dengan urut</h3>
+        <p>Kartu, tap masuk, peron, pindah kalau perlu, tap keluar. Enam langkahnya ada di satu halaman.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="scene">
+    <figure>
+      <img src="img/platform-sm.jpg" alt="Penumpang menunggu di peron Stasiun Manggarai, kereta Commuter Line berhenti di seberang." width="1200" height="900">
+      <figcaption>Peron Manggarai. Foto: Pilar Gusmao, CC BY-SA 4.0.</figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">Di peron</p>
+      <h2>Yang dilihat penumpang, itu yang dicari situs ini.</h2>
+      <p>Papan di peron menulis tujuan akhir kereta, bukan stasiun kamu. Kalau hasil pencarian bilang “Lintas Bogor, turun di Manggarai”, naik kereta bertuliskan Bogor atau Jakarta Kota yang melewati Manggarai — jangan naik yang tujuannya Cikarang.</p>
+      <a class="text-link" href="cara.html">Baca cara membaca papan peron</a>
+    </div>
+  </section>
+
+  <section class="lines" id="lintas">
+    <header class="sec">
+      <p class="eyebrow">Lintas</p>
+      <h2>Lima warna, lima arah.</h2>
+    </header>
+    <div class="line-grid" id="line-grid"></div>
+  </section>
+
+  <section class="hubs">
+    <header class="sec">
+      <p class="eyebrow">Kalau harus pindah</p>
+      <h2>Lima stasiun, hapal saja.</h2>
+      <p>Hampir setiap perjalanan lintas kawasan berhenti di salah satu stasiun ini. Nama yang muncul di hasil pencarian biasanya salah satunya.</p>
+    </header>
+    <ol class="hub-list" id="hub-list"></ol>
+  </section>
+
+  <section class="fare" id="tarif">
+    <div>
+      <p class="eyebrow">Tarif</p>
+      <h2>Diukur dari jarak, bukan dari warna lintas.</h2>
+      <p>Dua puluh lima kilometer pertama Rp3.000. Setiap sepuluh kilometer berikutnya ditambah Rp1.000. Bayarnya wajib non-tunai: kartu KMT, e-money bank, atau GoTransit.</p>
+      <p class="fine">Dasar: Keputusan Menteri Perhubungan Nomor 354 Tahun 2020. Per April 2026 skema ini belum berubah. Angka di pencarian rute adalah perkiraan, bukan tarif resmi.</p>
+    </div>
+    <dl>
+      <div><dt>25 km pertama</dt><dd>Rp3.000</dd></div>
+      <div><dt>Setiap 10 km berikut</dt><dd>+ Rp1.000</dd></div>
+      <div><dt>Bayar</dt><dd>Non-tunai</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="brand" href="index.html" aria-label="JALUR, beranda">
+      <img src="img/mark-v3.svg" alt="" width="38" height="38">
+      <span class="brand-text"><span class="word-wrap"><span class="word">Jalur</span><i class="streak" aria-hidden="true"></i></span><small>Commuter Jabodetabek</small></span>
+    </a>
+    <p class="foot-tag">Panduan lima lintas Commuter Line Jabodetabek: peta, rute, tempat pindah, dan perkiraan tarif.</p>
+  </div>
+  <div class="foot-col">
+    <h2>Jelajahi</h2>
+    <a href="peta.html">Peta lintas</a>
+    <a href="rute.html">Cari rute</a>
+    <a href="cara.html">Cara naik</a>
+    <a href="index.html#tarif">Tarif</a>
+  </div>
+  <div class="foot-col">
+    <h2>Sumber</h2>
+    <span>Data lintas, edisi 2026</span>
+    <span>Foto: Wikimedia Commons</span>
+    <span>Lisensi CC BY-SA 4.0</span>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Jalur</span>
+    <span>Lima lintas · 82 stasiun di peta</span>
+  </div>
+</footer>
+
+<script src="data.js?v=8"></script>
+<script src="app.js?v=14"></script>
+</body>
+</html>
